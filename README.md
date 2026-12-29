@@ -126,6 +126,12 @@ A read-only agent skill that audits GitHub issues against a specific commit, pro
 
 [View Repository](https://github.com/AGaroxs/github-issue-auditor-skill)
 
+### Terraform GCP Infrastructure
+
+A modular Infrastructure as Code framework for deploying secure, scalable, and observable cloud-native applications on Google Cloud Platform using Terraform and GitHub Actions.
+
+[View Repository](https://github.com/AGaroxs/terraform-gcp-infrastructure)
+
 ## Research Interests
 
 - Artificial Intelligence and Agentic Systems
